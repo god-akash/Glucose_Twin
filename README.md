@@ -1,31 +1,8 @@
-# 1. Team Details and College/Incubator Information
-
-
-**Team Name:** harshitastroporwal
-
-**Team Leader:** Harshit porwal
-**College/Institution:** National institute of technology, Raipur
-**Team Members:** Yashvardhan Shrotriya
-**College/Institution:** International Institute of Information Technology (IIIT), Bhubaneswar, Odisha, 
-**Team Members:** NIKHIL KUMAR TIWARI
-**College/Institution:** Vellore institute of technology,  Bhopal
-
-**Department/Branch:** Computer science Engineering
-
-GLUCOSE TWIN DEMO VIDEO LINK: https://youtu.be/l1jbjxoYlv0
-
-GLUCOSE TWIN PRESENTATION VIDEO LINK: https://youtu.be/gIIXUGWGJpI
-
-
-
-
-
-# 2. Project Title
 
 **Glucose Twin: An AI-Powered Predictive Digital Twin for Real-Time Glucose Monitoring and Personalized Health Risk Forecasting**
 
 
-# 3. Problem Statement and Healthcare Use Case
+#  Problem Statement and Healthcare Use Case
 
 ## Problem Statement
 
@@ -96,3 +73,7 @@ The complete Glucose Twin architecture, including system components, data flow, 
 📄 **[View / Download System Architecture (PDF)](docs/Glucose_Twin_Architecture.pdf)**
 
 📄 **[View / Download Project details PPT (PDF)](docs/GlucoseTwin_StratX_Digital_Twin_Challenge.pptx.pdf)**
+
+GLUCOSE TWIN DEMO VIDEO LINK: https://youtu.be/l1jbjxoYlv0
+
+GLUCOSE TWIN PRESENTATION VIDEO LINK: https://youtu.be/gIIXUGWGJpI
